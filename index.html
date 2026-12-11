@@ -298,8 +298,8 @@ async function render(name, verse) {
     text(line, y, englishFont, '#252c24');
     y += 60;
   }
-  text(verse.enRef + ' · NKJV', y - 10, 'bold 26px Arial', red);
-  text('Arabic Van Dyck · New King James Version · St-Takla.org',
+  text(verse.enRef + ' · KJV', y - 10, 'bold 26px Arial', red);
+  text('Arabic Van Dyck · King James Version · St-Takla.org',
     height - 254, '20px Arial', green, 'ltr', 490);
 
   const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
